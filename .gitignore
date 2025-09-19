@@ -1,0 +1,13 @@
+    # Ignore node_modules from both frontend and backend
+    frontend/node_modules
+    backend/node_modules
+
+    # Ignore .env file from the backend
+    backend/.env
+
+    # Ignore build folders and logs
+    frontend/build
+    npm-debug.log*
+    yarn-debug.log*
+    yarn-error.log*
+    
