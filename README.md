@@ -1,42 +1,196 @@
-Smart Parking Space Manager
-This is a full-stack web application for real-time parking management and automated billing.
+# Parking Space Manager with Traffic Updates Chatbot
 
-Project Structure
-This project is a monorepo containing two main parts:
+## Overview
 
-/frontend: The React.js client application built with Material-UI.
+Parking Space Manager with Traffic Updates Chatbot is a full-stack web application designed to simplify parking management by providing parking slot booking, real-time parking availability, traffic updates, and chatbot assistance. The system helps users find and reserve parking spaces efficiently while allowing administrators to manage parking resources effectively.
 
-/backend: The Node.js/Express.js server and RESTful API.
+---
 
-Prerequisites
-Node.js and npm
+## Features
 
-MongoDB
+### Parking Management
 
-How to Run the Project
-You will need to run two separate terminal instances simultaneously.
+* View available parking slots
+* Book parking spaces
+* Cancel bookings
+* Track occupied and available slots
+* Real-time parking status updates
 
-1. Running the Backend Server
-# Navigate to the backend folder
+### Traffic Updates Chatbot
+
+* Provides traffic information for selected locations
+* Answers parking-related queries
+* Displays real-time parking availability
+* Shows parking capacity information
+* Provides booking and cancellation guidance
+* Displays parking charges and support information
+
+### User-Friendly Interface
+
+* Simple and responsive design
+* Easy navigation
+* Fast and interactive user experience
+
+---
+
+## Tech Stack
+
+### Frontend
+
+* React.js
+* HTML5
+* CSS3
+* JavaScript
+
+### Backend
+
+* Node.js
+* Express.js
+
+### Database
+
+* MongoDB
+* Mongoose
+
+### Additional Tools
+
+* Git
+* GitHub
+
+---
+
+## Project Structure
+
+```text
+Parking-Space-Manager-with-Traffic-Updates-Chatbot
+│
+├── backend
+│   ├── controllers
+│   ├── models
+│   ├── routes
+│   ├── server.js
+│   └── package.json
+│
+├── frontend
+│   ├── public
+│   ├── src
+│   └── package.json
+│
+└── README.md
+```
+
+---
+
+## Database Schema
+
+### ParkingSpot
+
+| Field      | Type    | Description                |
+| ---------- | ------- | -------------------------- |
+| spotNumber | Number  | Unique parking slot number |
+| isBooked   | Boolean | Booking status             |
+| bookedBy   | String  | User who booked the slot   |
+| bookedAt   | Date    | Booking timestamp          |
+
+---
+
+## Installation
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/your-username/Parking-Space-Manager-with-Traffic-Updates-Chatbot.git
+```
+
+### Navigate to Backend
+
+```bash
 cd backend
+```
 
-# Install dependencies
+### Install Backend Dependencies
+
+```bash
 npm install
+```
 
-# Create a .env file in the backend folder with your MONGO_URI
-# Example: MONGO_URI=mongodb://localhost:27017/
+### Configure Environment Variables
 
-# Start the server (runs on http://localhost:5000)
+Create a `.env` file inside the backend folder.
+
+```env
+MONGO_URI=your_mongodb_connection_string
+PORT=5000
+```
+
+### Start Backend Server
+
+```bash
 npm start
+```
 
-2. Running the Frontend Application
-# (In a new terminal) Navigate to the frontend folder
+### Setup Frontend
+
+Open a new terminal:
+
+```bash
 cd frontend
-
-# Install dependencies
 npm install
-
-# Start the React app (runs on http://localhost:3000)
 npm start
+```
 
-Once both are running, open http://localhost:3000 in your browser.
+---
+
+## Sample Chatbot Queries
+
+* How many parking slots are available?
+* How many slots are occupied?
+* What is the parking capacity?
+* Is spot 5 available?
+* What are the parking charges?
+* How do I book a parking spot?
+* How do I cancel a booking?
+* Traffic near mall
+* Traffic near station
+* Traffic near airport
+* Help
+
+---
+
+## Future Enhancements
+
+* User authentication and authorization
+* Online payment integration
+* Google Maps integration
+* Real-time traffic APIs
+* Email and SMS notifications
+* AI-powered chatbot using Natural Language Processing
+* Parking analytics dashboard
+* Mobile application support
+
+---
+
+## Learning Outcomes
+
+This project helped in understanding:
+
+* Full Stack Web Development
+* RESTful API Development
+* MongoDB Database Management
+* Mongoose ODM
+* Frontend and Backend Integration
+* Git and GitHub Version Control
+* Real-Time Data Retrieval
+* Chatbot Development
+
+---
+
+## Author
+
+Aishwarya Satish
+
+---
+
+## License
+
+This project is developed for academic and learning purposes.
